@@ -19,6 +19,13 @@ or:
 
  qemu -hda nyan.img # does flicker a bit since wait for sync does not work
 
+nyan_sound.mbr is the same thing with music from the PC speaker, and still fits
+in front of the partition table (446 bytes, all of them used). To hear it in
+qemu, connect the speaker to an audio backend (pa, alsa, coreaudio, dsound..):
+
+ qemu-system-i386 -audiodev pa,id=snd -machine pcspk-audiodev=snd \
+                  -drive file=nyan_sound.img,format=raw
+
 For more info in MBR demos:
 
  http://io.smashthestack.org:84/intro/

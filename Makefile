@@ -1,6 +1,6 @@
 SHELL=/bin/bash
 
-TARGETS=nyan.mbr nyan.img nyan_io.mbr nyan_io.img nyan_nosync.mbr nyan_nosync.img
+TARGETS=nyan.mbr nyan.img nyan_io.mbr nyan_io.img nyan_nosync.mbr nyan_nosync.img nyan_sound.mbr nyan_sound.img
 OBJS=$(patsubst %.img, %.o, $(TARGETS))
 
 all: $(TARGETS)
